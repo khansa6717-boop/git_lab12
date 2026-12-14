@@ -1,1 +1,2 @@
 Git lets many developers work on the same project safely.
+Login form: users can enter a name and password.
